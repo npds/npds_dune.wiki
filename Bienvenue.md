@@ -1,4 +1,3 @@
-====== Bienvenue ======
 ![logo](http://www.npds.org/bible01.png)
 [[http://www.npds.org|{{ bible01.png}}]]
 (http://www.npds.org/bible01.png)
